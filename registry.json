@@ -64,6 +64,19 @@
           "description": "GG Login package"
         }
       }
+    },
+    "GG/Interaction": {
+      "versions": {
+        "0.0.1": {
+          "releaseTag": "gg-interaction-v0.0.1",
+          "assetId": 830949915,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-interaction-v0.0.1/gg-interaction-0.0.1.zip",
+          "sha256": "65d4305a4dacfdba087904e7883c0a022bfa5dad28e96ea8e7d604eaf28f15a0",
+          "dependencies": {
+            "GG/Core": "0.0.2"
+          }
+        }
+      }
     }
   }
 }
