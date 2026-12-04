@@ -10,6 +10,14 @@
           "sha256": "455468f9bfe1716f5e5e4f452b5b36769ed108cd36b7eaf58102a572c1b31775",
           "dependencies": {},
           "description": "GG Core package"
+        },
+        "0.0.2": {
+          "releaseTag": "gg-core-v0.0.2",
+          "assetId": 830878478,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-core-v0.0.2/gg-core-0.0.2.zip",
+          "sha256": "c31c4eaecd1f82ea6c979748757786e7fbab6fc83b26f4170089cd9374459a94",
+          "dependencies": {},
+          "description": "GG Core package"
         }
       }
     },
