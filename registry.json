@@ -182,6 +182,15 @@
           "dependencies": {
             "GG/Core": "1.0.0"
           }
+        },
+        "1.0.1": {
+          "releaseTag": "gg-reward-v1.0.1",
+          "assetId": 831225055,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-reward-v1.0.1/gg-reward-1.0.1.zip",
+          "sha256": "20717a985c0c9a24bcc13df3b78d966c09cb49487b008714818aa3b98e9459c9",
+          "dependencies": {
+            "GG/Core": "1.0.1"
+          }
         }
       }
     },
