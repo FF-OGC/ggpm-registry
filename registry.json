@@ -52,6 +52,16 @@
             "GG/Core": "0.0.2"
           },
           "description": "GG Login package"
+        },
+        "0.0.4": {
+          "releaseTag": "gg-login-v0.0.4",
+          "assetId": 830903003,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-login-v0.0.4/gg-login-0.0.4.zip",
+          "sha256": "af9901b6782f1ecadcb1b3d1f08616d428e448d42e3f4f31dadd49b20b639eff",
+          "dependencies": {
+            "GG/Core": "0.0.2"
+          },
+          "description": "GG Login package"
         }
       }
     }
