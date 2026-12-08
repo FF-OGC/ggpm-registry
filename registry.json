@@ -589,6 +589,16 @@
             "GG/Core": "1.3.0",
             "GG/Reward": "1.3.0"
           }
+        },
+        "1.4.0": {
+          "releaseTag": "gg-achievement-v1.4.0",
+          "assetId": 850572201,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-achievement-v1.4.0/gg-achievement-1.4.0.zip",
+          "sha256": "81b0f98c65864d37803dd6de2f9a6f67dd97e3d278d4dbeb0f66988896a1b682",
+          "dependencies": {
+            "GG/Core": "1.4.0",
+            "GG/Reward": "1.4.0"
+          }
         }
       }
     }
