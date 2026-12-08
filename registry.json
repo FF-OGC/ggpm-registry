@@ -133,6 +133,15 @@
           "dependencies": {
             "GG/Core": "1.1.0"
           }
+        },
+        "1.2.0": {
+          "releaseTag": "gg-login-v1.2.0",
+          "assetId": 850384173,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-login-v1.2.0/gg-login-1.2.0.zip",
+          "sha256": "e4b31adb795c640986733b4054b0264a4b7dfba11a6348041d2c2b4b52349b90",
+          "dependencies": {
+            "GG/Core": "1.2.0"
+          }
         }
       }
     },
