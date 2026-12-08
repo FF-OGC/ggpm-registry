@@ -46,6 +46,13 @@
           "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-core-v1.1.0/gg-core-1.1.0.zip",
           "sha256": "b45027a079af59e639cc56695c866257ec040d1f4bb5722e1e111bfa080e3fcf",
           "dependencies": {}
+        },
+        "1.2.0": {
+          "releaseTag": "gg-core-v1.2.0",
+          "assetId": 850383194,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-core-v1.2.0/gg-core-1.2.0.zip",
+          "sha256": "010cb8d0d150dbf7a355693c607ed25243be80ae05926d3ba57c443d5c784209",
+          "dependencies": {}
         }
       }
     },
