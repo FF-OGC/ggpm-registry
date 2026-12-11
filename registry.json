@@ -324,6 +324,15 @@
           "dependencies": {
             "GG/Core": "1.4.0"
           }
+        },
+        "2.0.0": {
+          "releaseTag": "gg-currency-v2.0.0",
+          "assetId": 864038688,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-currency-v2.0.0/gg-currency-2.0.0.zip",
+          "sha256": "e09bc0f74f9f91f3e4ea8747f8fb52382209cb4334a1fa46db418ca2cd3cb7e6",
+          "dependencies": {
+            "GG/Core": "2.0.0"
+          }
         }
       }
     },
