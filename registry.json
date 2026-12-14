@@ -332,6 +332,15 @@
           "dependencies": {
             "GG/Core": "2.0.2"
           }
+        },
+        "2.0.3": {
+          "releaseTag": "gg-interaction-v2.0.3",
+          "assetId": 878013623,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-interaction-v2.0.3/gg-interaction-2.0.3.zip",
+          "sha256": "dc5d914c742a128cea796fd4c2cc4e8888a13381c6afbe1817eafd899c22e40a",
+          "dependencies": {
+            "GG/Core": "2.0.3"
+          }
         }
       }
     },
