@@ -590,6 +590,15 @@
           "dependencies": {
             "GG/Core": "2.0.3"
           }
+        },
+        "2.0.4": {
+          "releaseTag": "gg-progression-v2.0.4",
+          "assetId": 883242088,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-progression-v2.0.4/gg-progression-2.0.4.zip",
+          "sha256": "73723e690acaa116e03785f46efe0b4523b3a7720f96c487716ca1b5ab49dbef",
+          "dependencies": {
+            "GG/Core": "2.0.4"
+          }
         }
       }
     },
