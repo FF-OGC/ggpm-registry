@@ -1191,6 +1191,16 @@
             "GG/Core": "2.0.7",
             "GG/Reward": "2.0.7"
           }
+        },
+        "2.0.8": {
+          "releaseTag": "gg-achievement-v2.0.8",
+          "assetId": 899129912,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-achievement-v2.0.8/gg-achievement-2.0.8.zip",
+          "sha256": "a7f5ad1fa0bd0e356f29904f1aac696343747f0d169b3e97296bdfe2405570a4",
+          "dependencies": {
+            "GG/Core": "2.0.8",
+            "GG/Reward": "2.0.8"
+          }
         }
       }
     },
