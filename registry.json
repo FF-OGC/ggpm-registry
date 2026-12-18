@@ -325,6 +325,15 @@
           "dependencies": {
             "GG/Core": "2.0.8"
           }
+        },
+        "2.0.9": {
+          "releaseTag": "gg-login-v2.0.9",
+          "assetId": 899176640,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-login-v2.0.9/gg-login-2.0.9.zip",
+          "sha256": "0199cdbb68d9421b97a31af06fe03d36cf8a47bd92a673fa9e5a73b577dc828c",
+          "dependencies": {
+            "GG/Core": "2.0.9"
+          }
         }
       }
     },
