@@ -1135,6 +1135,16 @@
             "GG/Core": "2.0.8",
             "GG/Reward": "2.0.8"
           }
+        },
+        "2.0.9": {
+          "releaseTag": "gg-shop-v2.0.9",
+          "assetId": 899177231,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-shop-v2.0.9/gg-shop-2.0.9.zip",
+          "sha256": "ca7d329afab9da56ad6803cefe5696fe28c99dfe2221a21aede8c12654e4f643",
+          "dependencies": {
+            "GG/Core": "2.0.9",
+            "GG/Reward": "2.0.9"
+          }
         }
       }
     },
