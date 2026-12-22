@@ -1520,6 +1520,15 @@
           "dependencies": {
             "GG/Core": "2.0.10"
           }
+        },
+        "2.0.11": {
+          "releaseTag": "gg-leaderboard-v2.0.11",
+          "assetId": 921383271,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-leaderboard-v2.0.11/gg-leaderboard-2.0.11.zip",
+          "sha256": "e81faed0e198a617650bee80dead68e542cc23159cf24939ba95d0b0dfcc5536",
+          "dependencies": {
+            "GG/Core": "2.0.11"
+          }
         }
       }
     }
