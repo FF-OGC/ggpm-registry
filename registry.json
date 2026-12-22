@@ -532,6 +532,15 @@
           "dependencies": {
             "GG/Core": "2.0.10"
           }
+        },
+        "2.0.11": {
+          "releaseTag": "gg-interaction-v2.0.11",
+          "assetId": 921382883,
+          "url": "https://github.com/FF-OGC/ggpm-registry/releases/download/gg-interaction-v2.0.11/gg-interaction-2.0.11.zip",
+          "sha256": "b2a885addf5ba2b96184634e8eb52fd04f71b2cf13acf24927db1033245a06cf",
+          "dependencies": {
+            "GG/Core": "2.0.11"
+          }
         }
       }
     },
